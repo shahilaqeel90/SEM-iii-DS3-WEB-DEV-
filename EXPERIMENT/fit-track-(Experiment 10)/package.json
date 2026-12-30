@@ -1,0 +1,9 @@
+{
+  "name": "fittrack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FitTrack - run backend and frontend together with one command",
+  "scripts": {
+    "dev": "node scripts/dev.js"
+  }
+}
