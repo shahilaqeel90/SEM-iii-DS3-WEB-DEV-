@@ -28,19 +28,19 @@ A collection of Node.js and browser JavaScript lab experiments covering events, 
 ## Project Structure
 
 - [Assignments](assignments/) contains the quiz forms, student session events, student REST API, and Express middleware assignments.
-- [Experiments](experiments/) contains the numbered Node.js labs.
+- [Experiments](classwork/experiments/) contains the numbered Node.js labs.
 - [Classwork](classwork/) contains JavaScript, DOM and events practice, miscellaneous examples, and reference material.
 
 ## Syllabus coverage
 
 | No. | Syllabus topic | Existing work |
 | --- | --- | --- |
-| 01 | Custom events, DOM-like events, and event loop | [Event emitter and button simulation](experiments/experiment-01-event-emitter/). The event-loop timing exercise is missing. |
-| 02 | File CRUD with Node's fs module | [File system examples](experiments/experiment-02-file-system/). Several operations are shown as commented examples. |
-| 03 | Basic HTTP server with headers and a status code | [HTTP server](experiments/experiment-03-http-server/). The existing example uses a holiday greeting as its response body. |
-| 04 | Basic GraphQL API | [GraphQL student API](experiments/experiment-04-graphql/). |
-| 05 | GET, POST, PUT, and DELETE routes | [Node HTTP CRUD](experiments/experiment-05-http-crud/). |
-| 06 | Express routes serving separate HTML pages | [Express routing](experiments/experiment-06-express-routing/). |
+| 01 | Custom events, DOM-like events, and event loop | [Event emitter and button simulation](classwork/experiments/experiment-01-event-emitter/). The event-loop timing exercise is missing. |
+| 02 | File CRUD with Node's fs module | [File system examples](classwork/experiments/experiment-02-file-system/). Several operations are shown as commented examples. |
+| 03 | Basic HTTP server with headers and a status code | [HTTP server](classwork/experiments/experiment-03-http-server/). The existing example uses a holiday greeting as its response body. |
+| 04 | Basic GraphQL API | [GraphQL student API](classwork/experiments/experiment-04-graphql/). |
+| 05 | GET, POST, PUT, and DELETE routes | [Node HTTP CRUD](classwork/experiments/experiment-05-http-crud/). |
+| 06 | Express routes serving separate HTML pages | [Express routing](classwork/experiments/experiment-06-express-routing/). |
 | 07 | Create studentDB and its students collection | No matching file found. |
 | 08 | Run CRUD operations on the students collection | No matching file found. |
 | 09 | Build a student REST API with Express and MongoDB | The [Student API Assignment](assignments/api_assignment/) covers Express routes and stores records in memory. The syllabus also requires MongoDB. |
@@ -54,7 +54,7 @@ A collection of Node.js and browser JavaScript lab experiments covering events, 
 - Optional: `curl` or Postman to test the HTTP servers
 - Optional: VS Code with the Live Preview extension for the HTML files
 
-From the repository root, run **npm ci** to install the GraphQL dependencies. Run **npm install --prefix experiments** to install the optional nodemon helper. For Experiment 6, run **npm ci --prefix experiments/experiment-06-express-routing**.
+From the repository root, run **npm ci** to install the GraphQL dependencies. Run **npm install --prefix classwork/experiments** to install the optional nodemon helper. For Experiment 6, run **npm ci --prefix classwork/experiments/experiment-06-express-routing**.
 
 Run the Node commands below from the repository root unless the example changes directories.
 
@@ -63,7 +63,7 @@ Run the Node commands below from the repository root unless the example changes 
 ## Node.js Experiments
 
 ### Experiment 1: Event Emitter
-**Location:** `experiments/experiment-01-event-emitter/`
+**Location:** `classwork/experiments/experiment-01-event-emitter/`
 
 **Aim:** Create and handle custom events using Node's `EventEmitter`.
 
@@ -77,8 +77,8 @@ Run the Node commands below from the repository root unless the example changes 
 
 **Run:**
 ```bash
-node experiments/experiment-01-event-emitter/eventemitter.js
-node experiments/experiment-01-event-emitter/exp1.js
+node classwork/experiments/experiment-01-event-emitter/eventemitter.js
+node classwork/experiments/experiment-01-event-emitter/exp1.js
 ```
 
 **Expected output:**
@@ -94,7 +94,7 @@ saurav hovered
 ---
 
 ### Experiment 2: File System
-**Location:** `experiments/experiment-02-file-system/`
+**Location:** `classwork/experiments/experiment-02-file-system/`
 
 **Aim:** Perform file operations using synchronous, callback-based, and promise-based approaches.
 
@@ -110,11 +110,11 @@ saurav hovered
 
 **Run:**
 ```bash
-node experiments/experiment-02-file-system/sync/fs_sync.js
-node experiments/experiment-02-file-system/async/async_fs.js
-node experiments/experiment-02-file-system/async/promises_then_catch.js
+node classwork/experiments/experiment-02-file-system/sync/fs_sync.js
+node classwork/experiments/experiment-02-file-system/async/async_fs.js
+node classwork/experiments/experiment-02-file-system/async/promises_then_catch.js
 ```
-Or with nodemon scripts from `experiments/`:
+Or with nodemon scripts from `classwork/experiments/`:
 ```bash
 npm run start:exp2-sync
 npm run start:exp2-async
@@ -132,7 +132,7 @@ Several operations in these files are commented out. Uncomment the section you w
 ---
 
 ### Experiment 3: Basic HTTP Server
-**Location:** `experiments/experiment-03-http-server/http-server.js`
+**Location:** `classwork/experiments/experiment-03-http-server/http-server.js`
 
 **Aim:** Build a web server with Node's core `http` module and set custom response headers.
 
@@ -140,7 +140,7 @@ Several operations in these files are commented out. Uncomment the section you w
 
 **Run:**
 ```bash
-node experiments/experiment-03-http-server/http-server.js
+node classwork/experiments/experiment-03-http-server/http-server.js
 ```
 
 **Test:**
@@ -154,13 +154,13 @@ curl -i http://localhost:3001
 
 ### Experiment 4: GraphQL API
 
-Run **npm ci** from the repository root, then run **node experiments/experiment-04-graphql/GRAPHQL.js**. Open [GraphiQL on port 4000](http://localhost:4000/graphql) and try the query **{ students { id name } }**. The example stores students in memory.
+Run **npm ci** from the repository root, then run **node classwork/experiments/experiment-04-graphql/GRAPHQL.js**. Open [GraphiQL on port 4000](http://localhost:4000/graphql) and try the query **{ students { id name } }**. The example stores students in memory.
 
 ---
 
 
 ### Experiment 5: CRUD with HTTP Methods
-**Location:** `experiments/experiment-05-http-crud/exp5.js`
+**Location:** `classwork/experiments/experiment-05-http-crud/exp5.js`
 
 **Aim:** Handle GET, POST, PUT, and DELETE requests on a single route without a framework.
 
@@ -168,7 +168,7 @@ Run **npm ci** from the repository root, then run **node experiments/experiment-
 
 **Run:**
 ```bash
-node experiments/experiment-05-http-crud/exp5.js
+node classwork/experiments/experiment-05-http-crud/exp5.js
 ```
 The server starts at `http://localhost:3000`.
 
@@ -193,7 +193,7 @@ curl http://localhost:3000/other                      # unknown route
 ---
 
 ### Experiment 6: Express Routing
-**Location:** `experiments/experiment-06-express-routing/`
+**Location:** `classwork/experiments/experiment-06-express-routing/`
 
 **Aim:** Serve multiple HTML pages through Express routes.
 
@@ -208,7 +208,7 @@ curl http://localhost:3000/other                      # unknown route
 
 **Run:**
 ```bash
-cd experiments/experiment-06-express-routing
+cd classwork/experiments/experiment-06-express-routing
 npm install
 node server.js
 ```
@@ -336,18 +336,18 @@ Practice scripts used while learning: file system practice (`exp2.js`, `new.js`)
 
 | Experiment | Command | Port |
 |---|---|---|
-| Exp 1: Event Emitter | `node experiments/experiment-01-event-emitter/eventemitter.js` | - |
-| Exp 2: File System | `node experiments/experiment-02-file-system/sync/fs_sync.js` | - |
-| Exp 3: HTTP Server | `node experiments/experiment-03-http-server/http-server.js` | 3001 |
-| Exp 4: GraphQL | `node experiments/experiment-04-graphql/GRAPHQL.js` | 4000 |
-| Exp 5: CRUD Server | `node experiments/experiment-05-http-crud/exp5.js` | 3000 |
-| Exp 6: Express | `cd experiments/experiment-06-express-routing && node server.js` | 3000 |
+| Exp 1: Event Emitter | `node classwork/experiments/experiment-01-event-emitter/eventemitter.js` | - |
+| Exp 2: File System | `node classwork/experiments/experiment-02-file-system/sync/fs_sync.js` | - |
+| Exp 3: HTTP Server | `node classwork/experiments/experiment-03-http-server/http-server.js` | 3001 |
+| Exp 4: GraphQL | `node classwork/experiments/experiment-04-graphql/GRAPHQL.js` | 4000 |
+| Exp 5: CRUD Server | `node classwork/experiments/experiment-05-http-crud/exp5.js` | 3000 |
+| Exp 6: Express | `cd classwork/experiments/experiment-06-express-routing && node server.js` | 3000 |
 | Assignment 2 | `node assignments/assignment-02-student-events/assignment2.js` | - |
 
 **Tips**
 - Exp 5 and Exp 6 both use port 3000, so stop one server before starting the other.
 - Press `Ctrl + C` to stop a running server.
-- Use `npm run dev` inside `experiments/` to run nodemon on the watched folders.
+- Use `npm run dev` inside `classwork/experiments/` to run nodemon on the watched folders.
 
 ## Tech Stack
 Node.js, Express 5, HTML5, CSS3, JavaScript (ES6+), nodemon
