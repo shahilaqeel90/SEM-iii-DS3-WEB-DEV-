@@ -1,0 +1,12 @@
+{
+  "watch": [
+    "experiment-01-event-emitter",
+    "experiment-02-file-system"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "node_modules"
+  ],
+  "exec": "node",
+  "delay": 1000
+}

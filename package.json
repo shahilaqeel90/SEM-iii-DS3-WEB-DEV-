@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.11.0",
+    "mongodb": "^8.0.0",
+    "nps": "^5.10.0",
+    "sum": "^0.1.4"
+  },
+  "name": "web-dev-sem(iii)",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shahilaqeel90/SEM-iii-DS3-WEB-DEV-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shahilaqeel90/SEM-iii-DS3-WEB-DEV-/issues"
+  },
+  "homepage": "https://github.com/shahilaqeel90/SEM-iii-DS3-WEB-DEV-#readme"
+}

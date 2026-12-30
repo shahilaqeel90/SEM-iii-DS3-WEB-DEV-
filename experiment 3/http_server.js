@@ -5,7 +5,7 @@ const server = http.createServer((req,res)=>{
 
 
 res.statusCode = 200;
-res.setHeader('content-Type','text/plan');
+res.setHeader('content-Type','text/plain');
 res.setHeader('X-powered-By','Node.js');
 
 
